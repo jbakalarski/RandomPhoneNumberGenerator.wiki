@@ -1,1 +1,1 @@
-## [Custom Templates](https://github.com/ThioJoe/YT-Spammer-Purge/wiki/Custom-Templates)
+## [Custom Templates](https://github.com/jedrzejme/RandomPhoneNumberGenerator/wiki/Custom-Templates)
