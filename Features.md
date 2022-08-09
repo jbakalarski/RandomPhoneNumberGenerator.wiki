@@ -1,0 +1,1 @@
+## [Custom Templates](https://github.com/ThioJoe/YT-Spammer-Purge/wiki/Custom-Templates)
