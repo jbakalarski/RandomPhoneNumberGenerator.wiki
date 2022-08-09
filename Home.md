@@ -1,2 +1,2 @@
-### Key Articles:
-#### [Features Documentation 🗎](https://github.com/jedrzejme/RandomPhoneNumberGenerator/wiki/Features)
+## Key Articles:
+### [Features Documentation 🗎](https://github.com/jedrzejme/RandomPhoneNumberGenerator/wiki/Features)
